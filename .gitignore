@@ -1,0 +1,14 @@
+HELP.md
+target/
+data/
+.idea/
+*.iml
+.mvn/wrapper/maven-wrapper.jar
+!mvnw
+!mvnw.cmd
+
+.env
+*.env.*
+!.env.example
+*.log
+.DS_Store
