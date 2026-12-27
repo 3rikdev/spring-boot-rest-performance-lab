@@ -38,4 +38,4 @@ UseCase (regras de negócio, @Cacheable, StopWatch)
 Repository (Spring Data JPA)
    │
    ▼
-H2 Database (5.000 registros gerados via CommandLineRunner)
+H2 Database (registros gerados via CommandLineRunner)
